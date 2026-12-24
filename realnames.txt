@@ -283,12 +283,14 @@
 0:0:8134880     hoboken .ru
 0:0:148463886   Joker .ru
 0:1:14398709    five5laps .ru
+0:0:158915566   bkmz .ru
+0:1:220101155   Rob .ru
 
 //Belarus .by
 0:0:18416505    Unisol .by
 0:1:20899101    bright .by
 0:1:25646482    demien .by
-0:1:39532362    Lexus(Fly*STAR?) .by(.ua?)
+0:1:39532362    Lexus(Fly*STAR?) .by
 0:1:26857142    Snatcher .by
 0:1:13648507    NooN .by
 0:0:19176342    Rvach .by
@@ -409,6 +411,17 @@
 0:0:456013637   Maksimka .ua
 0:0:597818474   pr0lert .ua
 0:0:32750496    L0ok_At_Me .ua
+0:1:14094051    Phoen1x .ua
+0:0:56493835    reebok .ua
+0:0:143506      cybercrab .ua
+0:1:543539572   cybercrab .ua
+0:1:613608573   Grief .ua
+0:1:542158971   Grief .ua
+0:1:612851469   Grief .ua
+0:1:533327747   Grief .ua
+0:1:543125180   Grief .ua
+0:0:583926200   Grief .ua
+0:0:580191793   Grief .ua
 
 //Latvia .lv
 0:0:229254288   GauSS?? .lv
@@ -826,6 +839,8 @@
 0:0:69589       dEMolite .de
 0:0:55350888    Gh0stQQ .de
 0:0:11706392    pacMan .de
+0:1:639538868   Lepha .de
+0:0:1927453     Lepha .de
 
 //Turkey .tr
 0:1:187581111   bluj .tr
@@ -1085,6 +1100,36 @@
 0:1:53867264    wEgz55 .tr
 0:1:596410633   Mehmet .tr
 0:1:85682130    BiSaXa .tr
+0:0:604946503   KingISuS .tr
+0:0:585322924   Ruzgar .tr
+0:0:2630666     Dispara .tr
+0:0:172357827   Rox .tr
+0:0:582405219   Nase .tr
+0:1:544745728   Nase .tr
+0:0:549492906   Nase .tr
+0:0:517188569   Nash .tr
+0:1:188087250   Yozgatli .tr
+0:0:579073918   Adven .tr
+0:1:566818139   Nase .tr
+0:1:196698305   Cennewar .tr
+0:1:159870268   Circle .tr
+0:0:462064085   Lazaretto .tr
+0:1:220310546   nurdik .tr
+0:0:12449496    Nase .tr
+0:0:439157541   Valpimone .tr
+0:0:636447963   Noktaa .tr
+0:0:611613277   Lafontaine .tr
+0:1:801137969   Ezici .tr
+0:1:125619716   qwe .tr
+0:1:2230170     3RocqunzeL* .tr
+0:0:634773068   Fr4uDeX .tr
+0:0:12276017    6heart .tr
+0:0:185268856l  Noktaa .tr
+0:1:911393544   Payne .tr
+0:1:197082244O  penMid .tr
+0:0:1927040     dogubey .tr
+0:0:147710984   Forty-Seven .tr
+0:1:577616150   Forty-Seven .tr
 
 //Finland .fi
 0:0:7945437     Reaper .fi
@@ -1218,6 +1263,8 @@
 0:0:10184695    luvstruck .bg
 0:1:149856878   LanbeR .bg
 0:1:184038160   Kisimov .bg
+0:0:35879020    trix .bg
+0:1:798349098   Chucky .bg
 
 //Netherlands .nl
 0:1:48870741    XiSz .nl
@@ -1767,6 +1814,137 @@
 0:0:72183061    enri .ar
 0:0:4250        kendo .ar
 0:1:46574739    marc0z] .ar
+0:0:1278096170  performance .ar
+0:0:477588403   Pegasus .ar
+0:1:774814082   Exequiel .ar
+0:1:61645002    Relax .ar
+0:1:621633393   House .ar
+0:1:9473175     er!ck .ar
+0:0:243271802   wailer .ar
+0:0:557990675   Bagu .ar
+0:0:963739129   cheto .ar
+1:0:1961661642  chitero .ar
+0:0:11791588    diego .ar
+0:1:205015711   Ladro .ar
+0:0:92330921    nachoz .ar
+0:1:553484917   Adidas .ar
+0:0:681323252   drAke .ar
+0:0:123392798   Drake .ar
+0:0:695951999   laz .ar
+0:1:640867005   pixar .ar
+0:1:494794169   Gaatii .ar
+0:0:626873630   Lautaro .ar
+0:0:554603881   Valentain .ar
+0:0:94955175    windows .ar
+0:0:554657285   Lautaro .ar
+0:0:196207668   Gamer .ar
+0:1:90601815    Perfect .ar
+0:0:94238448    Reznik .ar
+0:1:622665661   Lautaro .ar
+0:1:561820299   Seba .ar
+0:1:109190697   Nuniz .ar
+0:1:171589244   Malon .ar
+0:1:229565814   Bredda .ar
+0:1:42185013    Luchox .ar
+0:0:199184672   Rinoval .ar
+0:0:763299414   Kahless .ar
+0:0:180991027   Ivan .ar
+0:0:45647437    Hollandh4x .ar
+0:0:524288096   Cross .ar
+0:1:208126050   Ntx .ar
+0:0:1650974972  TIBURONSI .ar
+0:0:1424085409  daniel .ar
+0:1:426852827   Divinex .ar
+0:0:639657473   Joako .ar
+0:0:52575268    Isma .ar
+0:0:441126904   Crazy .ar
+0:1:73557925    Exspectred .ar
+0:0:184438380   rom .ar
+0:1:536727144   ox .ar
+0:0:96737221    MaX`Bizkit .ar
+0:0:800943595   Aphelion .ar
+0:1:97392399    Thanatos .ar
+0:0:43139       Thanatos .ar
+0:0:1989120743  f3r .ar
+0:0:138055131   f3r .ar
+0:0:215120976   Zasko .ar
+0:1:94174520    Panda .ar
+0:0:497170818   tronc .ar
+0:1:201117828   Haters .ar
+0:1:96859934    washo .ar
+0:0:200452753   Gauss .ar
+0:0:753572458   Riano .ar
+0:0:507416431   ToxmoN .ar
+0:0:1229167672  beek .ar
+0:0:483951471   Darvulia .ar
+0:0:1351190457  Roman .ar
+0:1:523496185   Relax .ar
+0:0:530500259   Drake .ar
+0:1:118676457   Stigma .ar
+0:1:50687625    kocainez .ar
+0:0:487541551   Ztx .ar
+0:1:157213664   ch!noz .ar
+0:1:198703240   DarK_KnighT .ar
+0:0:40934520    Shine .ar
+0:1:101347835   Divinex .ar
+0:0:507399591   F4ku .ar
+0:1:588959152   Pandora .ar
+0:1:35721664    akiles .ar
+0:0:244344126   Noga .ar
+0:0:166763271   trem!x .ar
+0:1:505551013   kr .ar
+0:0:441355832   CACHI .ar
+0:1:245306329   voksius .ar
+0:1:46045392    Mapache .ar
+0:1:120459928   wildauzzie .ar
+0:0:1823469206  Flint .ar
+0:0:1064326797  Gothenss .ar
+0:0:711198575   Santy .ar
+0:0:1082412423  NikiTuu .ar
+0:0:657612009   Xsucer .ar
+0:0:1640526819  Hydra .ar
+0:0:530565199   s1mple .ar
+0:0:757514189   Benja .ar
+0:1:441426185   bodoke .ar
+0:0:513955304   Cop .ar
+0:0:197812817   Mojito .ar
+0:1:42710096    Wobofet .ar
+0:1:46026       Luxray .ar
+0:0:179686364   Luxray .ar
+0:0:187295653   Laura .ar
+0:0:33940431    Ar!eeL .ar
+0:1:241201268   Enemy .ar
+0:1:746487476   L .ar
+0:1:515699596   Elmo .ar
+0:1:111114765   Fanatic .ar
+0:1:632969418   Octa .ar
+0:1:627657319   Deku .ar
+0:1:98116562    Fede .ar
+1:0:1669182586  Aphelion .ar
+0:1:831768086   chapu .ar
+0:0:573949919   Pudin .ar
+0:0:6497270     Kiosser .ar
+0:0:104376784   Kendo .ar
+0:0:438849575   Ble$sed .ar
+0:1:90162749    Nic0 .ar
+0:1:555640      dam .ar
+0:0:920695856   dam .ar
+0:0:912240      Reznik .ar
+0:0:886880      Bagu .ar
+0:1:243009517   Flatron .ar
+0:1:62304590    Isma .ar
+0:0:150953481   Lasto .ar
+0:0:195931723   Zetrax .ar
+0:1:513560197   dam .ar
+0:0:825701420   Alacran .ar
+0:0:87544184    Pastrana .ar
+0:1:232829941   House .ar
+0:1:916647511   Lautaro .ar
+0:0:510368632   Chapu .ar
+0:0:502180699   Chapu .ar
+0:0:921458270   Chapu .ar
+0:1:17646011    Pelo .ar
+0:0:570875308   Beek .ar
 
 //Peru .pe
 0:1:80126850    ~oAs!s .pe
@@ -1811,6 +1989,584 @@
 0:1:74321843    oLie .pe
 0:0:61894434    Dcarlox .pe
 0:1:175050505   glines .pe
+0:0:1739205376  Nagato .pe
+0:0:1654975581  Gulru Sipahi .pe
+0:0:721866608   ratz .pe
+0:1:525492480   AutoVuns .pe
+0:1:565929606   Stark .pe
+2:0:243572524   Aldair .pe
+0:0:70:27523    Josemaria .pe
+0:0:420941848   desgarrador .pe
+0:0:562158051   Joa .pe
+0:1:505191466   SUPER .pe
+0:1:572013848   Gypsy .pe
+0:1:552422979   Riply .pe
+0:0:1890940368  resorte .pe
+0:1:655505604   GM .pe
+0:0:584721473   lechuguex .pe
+0:0:2079569620  cesarin .pe
+0:0:633298451   pechito .pe
+1:0:311400627   Raz .pe
+0:0:1389186720  Raz .pe
+0:0:311400627   Raz .pe
+0:1:544462601   wood .pe
+0:1:901021474   Riply .pe
+0:0:657120712   Riply .pe
+0:1:883076634   Riply .pe
+0:1:60604221    Riply .pe
+0:0:88412612    Assassin .pe
+0:1:30956       Kensan .pe
+0:0:2060659118  Joshito .pe
+0:0:632218194   Dreak .pe
+0:1:766786628   Yerbita .pe
+0:1:32256859    MarcOz .pe
+0:0:1522309125  Nobody .pe
+0:0:207803697   Poeta .pe
+0:0:572710750   FRANK .pe
+0:0:31465       MarcOz .pe
+0:1:625895773   cesariin .pe
+0:0:955862984   CHOLO FINO .pe
+0:0:1146049338  Alma Solitaria .pe
+0:0:86552       Assassin .pe
+0:1:107218298   Daniel .pe
+0:1:810415334   Alonso .pe
+0:0:188966666   Luis .pe
+0:0:906774257   Dcarlox .pe
+0:1:506160067   Heisenberg .pe
+0:0:535815908   Duko .pe
+0:0:492685588   Frangalister .pe
+0:1:557933121   Tito .pe
+0:0:1073351306  Depredador .pe
+0:1:504776277   Exnak .pe
+0:1:430686375   Steven .pe
+0:0:631306871   NinioNero .pe
+0:0:1146721236  Brandom .pe
+0:4:413168133   Chachis .pe
+0:1:763565603   Fake-Nobody?? .pe
+0:0:230302479   Nobody .pe
+0:0:2036951860  Ludmila .pe
+0:1:484679905   Frangalister .pe
+0:1:485604757   LAMBAT .pe
+0:0:682997720   Jorgel .pe
+0:0:1968146032  Leonidas .pe
+0:0:251375744   0wen77 .pe
+0:1:750373524   Reyli .pe
+0:0:639807539   Psicologo .pe
+0:0:1755317221  William .pe
+0:0:2109281250  Suplente de mao .pe
+0:1:506549307   TESLA .pe
+0:0:1849828315  Mao .pe
+0:0:774557983   Dream .pe
+0:1:1684202922  A.L .pe
+0:1:738151600   100tifico .pe
+0:1:738879996   Erick .pe
+0:0:1002565086  exnak .pe
+0:1:639332163   Aldair .pe
+0:1:605757144   Cesar .pe
+0:0:1837285592  wood .pe
+0:0:912638726   bootzzito .pe
+0:0:76969015    Lalisa_ .pe
+0:1:591862316   Advance-Renzo .pe
+0:1:571404263   Raul .pe
+0:0:632034926   Mordekai .pe
+0:0:614047606   D4sk .pe
+0:0:468817797   FERNANDO SICARIO .pe
+0:0:565821347   yerbita .pe
+0:0:1970091845  Ninio .pe
+0:0:1792226956  Ghost.pe / Mesias .pe
+0:0:947787865   Dn Gato .pe
+0:1:158670216   Crisho .pe
+0:1:168420292   Ale luke .pe
+0:0:330783574   Mesias .pe
+0:0:458301588   Dest .pe
+1:0:588096745   Luis .pe
+0:1:554712607   Novato .pe
+1:0:1569116370  sayu .pe
+0:1:532592440   Nesvit .pe
+0:1:695882408   Bendercito .pe
+0:0:1930141876  RAAA .pe
+0:0:463918774   Dk de Huancayo .pe
+0:0:199736227   Arcano .pe
+0:0:2124792397  Ludmila .pe
+0:0:918052518   Mordekai .pe
+0:0:58767014    intel .pe
+0:0:607900794   GM .pe
+1:0:1271087289  Aldair .pe
+0:0:426316372   Sebas .pe
+0:1:60455407    Fer .pe
+0:0:1569116370  Sayu .pe
+0:0:251374744   0wen77 .pe
+0:0:588096745   Luis .pe
+0:1:509760785   Jhojan .pe
+0:1:621561107   Darkpro .pe
+0:0:1754822118  Pechito .pe
+0:0:60086368    TSG .pe
+0:0:1150463085  Stark .pe
+0:1:223128115   Abraham .pe
+0:0:571107665   ClouD .pe
+0:0:571149335   Anyelll .pe
+0:0:145355897   leo .pe
+0:0:554923203   Cleyner .pe
+0:1:571487188   ALCANTIS .pe
+0:0:242719912   Diego Naow .pe
+0:0:610467891   Kaio-ken .pe
+0:1:555159227   fake2 .pe
+0:1:554797707   katup .pe
+0:0:530866756   Akuma .pe
+0:0:147292495   Electro87 .pe
+0:0:571448415   Fantomas .pe
+0:0:309333309   ASSASIN .pe
+0:0:48368249    0wen77 .pe
+0:1:116249060   BrianLS .pe
+0:1:532940000   Miskito .pe
+0:0:1185629837  FAKE2 .pe
+0:1:194904683   M a r c o h o l i c o .pe
+0:0:108099454   JALABOLAS .pe
+0:0:822314645   party .pe
+0:0:217916983   :) .pe
+0:0:1368337659  +++++++ .pe
+0:0:443644909   alex del pozo .pe
+0:1:182947220   Zelayes-Kun .pe
+0:0:390624613   Nicole .pe
+0:0:575397577   Psicologo .pe
+0:1:192162886   twice .pe
+0:0:1844190725  Raz .pe
+0:1:219242493   100tifiko .pe
+0:0:768080309   iZayrox|ys99| .pe
+0:0:78370801    Kimi .pe
+0:1:80108155    Cleyner .pe
+0:0:506960393   kelovi .pe
+0:1:246431862   Virus .pe
+0:0:219221999   Raykaza .pe
+0:1:566478864   RoBmAn .pe
+0:0:1335591418  Desmond .pe
+0:1:100602348   Edi .pe
+0:0:1025095646  fake .pe
+0:0:1123067694  ParKER .pe
+0:1:36505001    AnGeL .pe
+0:1:541464828   FDJ - MR .pe
+0:0:1803630139  Renzo .pe
+0:1:437469889   D'Arrigo .pe
+0:0:61338758    Diandera .pe
+0:0:518719702   Stark .pe
+0:1:530541673   Luis-Josue .pe
+0:0:484916500   Daniel Blas .pe
+0:0:530798587   Exodia .pe
+0:0:1137556389  :) .pe
+0:0:754398022   Yellowcard .pe
+0:1:418711435   ew.nose .pe
+0:1:451630148   James.nose .pe
+0:1:48568561    JhEymicitO .pe
+0:0:745769573   La gorda sexy .pe
+0:0:2072758795  [ V-_-V ]* IP_6666 .pe
+0:1:27054543    skueRe | @XtiAN' .pe
+0:0:1398427212  Player .pe
+0:0:1362660475  Siempre lag .pe
+0:1:112591987   timoteo .pe
+0:0:1387823845  573V3N .pe
+0:0:1922143166  w .pe
+0:1:93654258    Hector .pe
+0:0:1187091186  Luna.pe / Drox .pe
+0:0:456392980   Luna .pe
+0:1:510464553   Vendetta .pe
+0:0:1063148421  Yarita Lizeth .pe
+0:0:1851351495  skik .pe
+0:0:407266503   Napalm.pe/Yoshiski .pe
+0:0:633806232   Yoshiski.pe / gdM.Sofia .pe
+0:0:362076860   Riddim .pe
+0:1:458203089   Ajax .pe
+0:1:74940414    templao .pe
+0:0:1050584811  1988 .pe
+0:0:198308749   FoXy .pe
+0:0:216043567   LuPo RoSSo .pe
+0:1:180920960   Chalon .pe
+0:0:1944812976  Marranosky .pe
+0:0:80354420    GAAAA .pe
+0:0:481354389   italo tu cachero .pe
+0:0:786685883   Player .pe
+0:1:197633575   Fjo .pe
+0:0:626420622   SIXTYNINE-cheto .pe
+0:0:1417113402  A .pe
+0:0:780611885   sapo .pe
+0:1:506991943   Klibre .pe
+0:0:82719606    vistima .pe
+0:0:624233948   vistima .pe
+0:0:2121881273  A-cheto .pe
+0:0:57312110    Alvin Yakitori .pe
+0:0:2055505943  Alvin Yakitori .pe
+0:0:837650884   xd .pe
+0:0:828028326   tu mama .pe
+0:0:1392173466  McCali$ter .pe
+0:0:947350172   O_o .pe
+0:0:1987014849  1 .pe
+0:0:638474351   aesopROCK .pe
+0:0:1829202809  RataLoca .pe
+0:1:464153109   :( .pe
+0:0:244668703   Player .pe
+0:0:176582370   eowppq .pe
+0:0:137009688   G9-Sentry .pe
+0:0:1872022622  rodrigo :v .pe
+0:0:1817810700  sdotfyeg .pe
+0:0:2077991807  Andriu.pe / SnipeR .pe
+0:0:1598253637  000 .pe
+0:0:305011361   Adrian :) .pe
+0:1:94749539    1007if1c .pe
+0:0:1289827811  ME CACHO A.pe / matreros.j .pe
+0:0:1861395453  lMax .pe
+0:0:418526605   Player .pe
+0:0:1850798535  ABEL AGUERO .pe
+0:0:1304840953  Godsmack .pe
+0:0:426622672   FranGali$ter .pe
+0:0:1879874118  Maria JERUSALEN.pe [CHETO] .pe
+0:0:226631018   Assassins_1.6 .pe
+0:0:434775827   Etzer .pe
+0:0:55893446    Racumin .pe
+0:0:563614580   iCrafteroPro .pe
+0:0:588615435   Neo .pe
+0:0:454360761   reyli .pe
+0:1:123955848   Dennis .pe
+0:0:917787471   alex .pe
+0:0:1122758762  shroud .pe
+0:0:145047568   590 .pe
+0:0:1060245358  tony.pe cheto .pe
+0:0:1016016201  kensan hijo .pe
+0:0:1499168845  NaNi .pe
+0:0:123788298   ice .pe
+0:0:964555806   kakarotto .pe
+0:0:116532373   Imstruktor .pe
+0:0:459948887   Hugo .pe
+0:1:810841893   BrunoLB .pe
+0:0:157646989   MISTERIO .pe
+0:4:413889029   chachis .pe
+0:0:975402972   neta .pe
+0:0:581206812   TSG 1899 Hoffenheim .pe
+0:0:17070307    orchid .pe
+0:0:1253377975  Dutty .pe
+0:0:1725120736  darwin .pe
+0:0:943335155   Dks .pe
+0:0:1994117307  AnGeL .pe
+0:0:742710387   Russo .pe
+0:0:816389711   newbie .pe
+0:0:65703829    fake-essemm .pe
+0:0:1095271992  trount .pe
+0:0:1754304365  player .pe
+0:0:1152736213  time machine .pe
+0:0:1368603792  BullsOP .pe
+0:0:441460713   ku$h .pe
+0:1:220558711   bananel .pe
+0:0:982085954   Jheimicito .pe
+0:0:1075731246  atk nose .pe
+0:1:763720724   Telefoon .pe
+0:0:1573728331  gatogordo .pe
+0:0:914298279   NaNi .pe
+0:0:531855975   NaNi .pe
+0:0:202838388   1007if1c0 .pe
+0:0:560309394   olie .pe
+0:0:515779662   qll .pe
+0:1:188942360   Jhoan .pe
+0:0:2088839526  Jhoan .pe
+0:0:1811890103  NIRVAM .pe
+0:0:240863861   NIRVAM .pe
+0:0:144290557   a .pe
+0:0:1934265002  knd .pe
+0:0:111023139   knd .pe
+0:0:1850490882  Kaio-Ken .pe
+0:0:1261440912  Kaio-Ken .pe
+0:0:956164093   Eliaz .pe
+0:0:1863200378  Eliaz .pe
+0:0:186336430   Eliaz .pe
+0:0:244098545   Ca$h .pe
+0:0:1948256714  Ca$h .pe
+0:0:1715340280  ku$h .pe
+0:0:34102284    FRANK .pe
+0:0:1065155329  luis rocca .pe
+0:0:1292794016  cancer .pe
+0:0:219122837   beats .pe
+0:0:847737957   playtime-fake-faltoso .pe
+0:0:434222886   knd .pe
+0:0:80412136    Sergio .pe
+0:0:1761626344  Robman .pe
+0:0:1546331684  gatoflako .pe
+0:1:216699089   Luna .pe
+0:0:1937785594  Kaio-Ken .pe
+0:0:637829320   Jhony .pe
+0:1:197659020   r!Ot .pe
+0:1:441464316   katty .pe
+0:4:1003376902  katty .pe
+0:0:1361987048  milita .pe
+0:0:1754725339  Unicachi-Net .pe
+0:0:1754297336  Unicachi-Net .pe
+0:0:1755825210  Unicachi-Net .pe
+0:0:207245486   Unicachi-Net .pe
+0:0:1530557540  Unicachi-Net .pe
+0:0:709471377   Unicachi-Net .pe
+0:0:1754297091  Unicachi-Net .pe
+0:0:965995912   Unicachi-Net .pe
+0:0:1754271256  Unicachi-Net .pe
+0:0:2069125258  R E N .pe
+0:1:795010555   Beatrizuwu .pe
+0:0:78362115    R E N .pe
+0:1:149417027   Degollador .pe
+0:0:219754440   Kiara .pe
+0:0:1908420569  Cheap Soul .pe
+0:0:433085389   Tomy .pe
+0:1:60000006    Finn .pe
+0:1:437373314   Lee .pe
+0:0:53934013    Bass .pe
+0:0:1093102742  Cabinet .pe
+0:0:1549910965  Wozniak .pe
+0:0:1838275360  SMiLE .pe
+0:0:1946528223  Jiren .pe
+0:1:213090556   Vanbuuren .pe
+0:0:212432259   Hanako .pe
+0:0:1040309322  nose3 .pe
+0:0:1222829658  WilsoftNET .pe
+0:1:84430599    Jose .pe
+0:0:343147160   RIOT .pe
+0:0:1818046749  RIOT .pe
+0:0:654841753   Edgar .pe
+0:0:2134405589  Posit!v .pe
+0:0:597168701   PoLter .pe
+0:0:791521768   RIOT .pe
+0:0:1733161869  crozover .pe
+0:0:7240537     Fly!ngCat .pe
+0:1:62314615    Fly!ngCat .pe
+0:0:681580472   Liam .pe
+0:0:728302721   Cabinet .pe
+0:0:86910454    Yellowcard .pe
+0:0:1418238008  Yellowcard .pe
+0:0:1875940270  nose3 .pe
+0:0:1619163976  WilsoftNET .pe
+0:0:183997316   Leca .pe
+0:0:1495476863  Cabinet .pe
+0:0:406085611   Cabinet .pe
+0:0:1207781323  Cabinet .pe
+0:0:474805343   Yellowcard .pe
+0:0:1469845496  Lausurpadora .pe
+0:0:685929805   razZa .pe
+0:0:404440333   razZa .pe
+0:0:171898014   razZa .pe
+0:0:420343377   razZa .pe
+2:0:176673086   chachis .pe
+0:0:745587900   el legendario anonimo .pe
+0:0:1395731060  Maligno .pe
+0:0:77742788    kevinScott .pe
+0:1:565309564   kevinScott .pe
+0:0:1235396574  kenny .pe
+0:0:2077463800  Finnelpro .pe
+0:0:466062909   RIOT .pe
+0:0:304524851   RIOT .pe
+0:0:565270970   kevinscott .pe
+0:0:985322614   Cabinet .pe
+0:0:355121440   Leca .pe
+0:0:796780381   JhEymicitO .pe
+0:0:1623137675  Nirvana .pe
+0:0:204520836   Neme .pe
+0:1:85117298    Chris .pe
+0:1:92075154    StanD!n .pe
+0:1:108805070   matatelas .pe
+0:0:132741824   SarGeras .pe
+0:0:108814098   SarGeras .pe
+0:0:641874852   Black Rock Shooter .pe
+0:0:65588566    Chris .pe
+0:0:336719863   Daniel Blas .pe
+0:0:94744336    RoBmAn .pe
+0:0:1170480336  Neme .pe
+0:0:1572786360  1nstinct .pe
+0:0:1421183849  enip .pe
+0:0:122639082   ZeuS .pe
+0:0:19413076    Staind .pe
+0:0:96964656    Freddy .pe
+0:0:94199085    DiegoC .pe
+0:0:670179301   Ozzy .pe
+0:0:1612140585  Ozzy .pe
+0:0:1496157832  Beatz .pe
+0:0:43218472    FranceZ .pe
+0:0:145865999   JuDo .pe
+0:0:40341851    ParisHoMMe .pe
+0:0:2102740492  Kickass .pe
+0:1:597257097   HARMAN .pe
+0:1:509285638   Andriu .pe
+0:1:557324323   Navas .pe
+0:0:1837721313  Na!x .pe
+0:1:159617857   gato .pe
+0:0:1896293754  Brian C .pe
+0:0:595002649   JoseLuisPp .pe
+0:0:1382073928  FraN .pe
+0:0:1701757260  Seicer .pe
+0:1:11467       Fly!ngCat .pe
+0:0:78673331    Murth!x .pe
+0:0:2088270680  UNKNOWN .pe
+0:0:1242898528  UNKNOWN .pe
+0:0:997749164   UNKNOWN .pe
+0:0:1600151203  UNKNOWN .pe
+0:0:1522612972  UNKNOWN .pe
+0:0:2064298000  UNKNOWN .pe
+0:0:215602759   UNKNOWN .pe
+0:0:1317425050  UNKNOWN .pe
+0:0:999249081   Hugo .pe
+0:0:1184186853  Groove .pe
+0:0:26151077    KillJoy .pe
+0:0:1198585120  Redbull .pe
+0:0:16669102    merxenario .pe
+0:0:763748184   matatelas .pe
+0:0:304204120   Z1k4ri0 .pe
+0:0:1954596998  Yellowcard-new .pe
+0:0:941561203   Yellowcard .pe
+0:0:1954598525  yEllowCarD .pe
+0:0:1798665953  YellowCard .pe
+0:1:58541074    Jheymicito .pe
+0:0:1904161081  Punk .pe
+0:0:365842000   G@T0 .pe
+0:0:679464270   G@T0 .pe
+0:0:247555401   G@T0 .pe
+0:0:1236312319  ZiikariiO .pe
+0:0:1954598386  Anarkia .pe
+0:0:880064827   adrian shephard .pe
+0:0:970608500   JoRD4N .pe
+0:0:978956063   unnamed .pe
+0:0:801446772   Cham .pe
+0:0:986164401   Cham .pe
+2:0:1926238404  JorgeL .pe
+0:0:1852513791  alonzo .pe
+0:0:676542523   psycho .pe
+0:0:1381570533  psycho .pe
+0:0:48576211    oAs!s .pe
+0:0:1579570132  oAs!s .pe
+0:0:554012222   Kaio-ken .pe
+0:0:1032256647  Kaio-ken .pe
+0:0:1035042412  Kaio-ken .pe
+0:0:1643311564  Kaio-ken .pe
+0:0:208162976   diabolico .pe
+0:0:127358564   dante .pe
+0:0:1653321229  cacha cabro .pe
+0:0:985283915   Yauarhuaca .pe
+0:0:408820553   Joselito .pe
+0:0:443085350   Joselito .pe
+0:0:990593655   urbanz .pe
+0:0:1481519655  G@tO .pe
+0:0:991733078   Fredy .pe
+0:0:1138045747  psycho .pe
+0:1:68574       Kensan .pe
+0:0:1512302885  Wolf .pe
+0:0:1204893494  Wolf .pe
+0:0:194517414   Rama .pe
+0:0:1413894686  Crash .pe
+0:1:504465008   Lupo .pe
+0:0:1344672819  Crash .pe
+0:0:941982459   JucarY .pe
+0:0:880684761   JucarY .pe
+0:0:478019270   JucarY .pe
+0:0:1902767252  MasteR .pe
+0:0:144486315   Tatufex .pe
+0:0:1650326817  Tatufex .pe
+0:0:1372953796  Tatufex .pe
+0:0:1330964006  ZaGa .pe
+0:0:1631815602  ZaGa .pe
+0:0:1954598197  ZaGa .pe
+0:0:54212322    ZaGa .pe
+0:0:508713068   Chris .pe
+0:0:1741232349  Chris .pe
+0:0:464588973   Liam .pe
+0:0:8335085     Liam .pe
+0:0:35044213    V3n0W .pe
+0:0:924394263   Clever .pe
+0:0:792707441   Raz .pe
+0:0:620136431   CesaR .pe
+0:1:48452728    Rockzito .pe
+0:1:59018771    Auzder .pe
+0:1:58653617    CesaR .pe
+0:0:8671511818  PitlBull .pe
+0:0:867151181   PitlBull .pe
+0:0:1732397681  Tatufex .pe
+0:0:590021313   falso urban .pe
+0:0:210458082   Darkzito .pe
+0:0:205615212   Darkzito .pe
+0:0:678072561   Darkzito .pe
+0:0:264321357   SusanBoyle .pe
+0:0:668868255   JucarY .pe
+0:0:547854502   Darkmencito .pe
+0:0:994932098   Archer .pe
+0:0:230300760   diabolico .pe
+0:0:681808592   Whorkein .pe
+0:0:636436141   Rockman .pe
+0:0:828864325   K3NS4N .pe
+0:0:160459848   Andre .pe
+0:0:1202200000  Urban .pe
+0:1:43643020    Urban .pe
+0:0:1279091305  Urban .pe
+0:0:1345093291  FransHiTo .pe
+0:0:633694554   FransHiTo .pe
+0:0:440178938   FrANsHiitO .pe
+0:0:1067633398  JhEymicitO .pe
+0:0:870862066   JhEymicitO .pe
+0:0:2125101774  torito .pe
+0:0:1931827542  Tres Patines .pe
+0:0:229330969   Tres Patines .pe
+0:0:1199751465  Punk .pe
+0:0:1076023700  JulioCesar .pe
+0:0:2098479517  eldesgarrador22 .pe
+0:0:266062633   SCaliN .pe
+0:0:1075854046  Alekz .pe
+0:0:1798558933  BlindSide .pe
+0:0:2054510896  J@e .pe
+0:0:1967831991  SeRGiO .pe
+0:0:1952065469  SeRGiO .pe
+0:0:669582423   Silver .pe
+0:0:1955778279  knd .pe
+0:0:18962180    diazepunk .pe
+0:0:454843813   JuaNka .pe
+0:0:478864573   JeffNero .pe
+0:1:555997320   Disturbi0 .pe
+0:0:1346081071  miguel .pe
+0:0:592093638   Doctrine Dark .pe
+0:0:1153339163  Rockzito .pe
+0:0:1640861287  jilaso .pe
+0:0:1286670841  culo .pe
+0:0:155030567   masterdook67 .pe
+0:0:745028116   IamRock .pe
+0:0:1603434088  OutSide .pe
+0:0:1655408339  Carlos .pe
+0:0:458382278   SyAvA .pe
+0:0:2135541165  SyAvA .pe
+0:0:680052689   Saulash .pe
+0:0:2059141441  ArCheR .pe
+0:0:115186700   M.V.P .pe
+0:0:681264908   3 patines .pe
+0:0:1069145250  KillJoy .pe
+0:0:543701300   RoBmAn .pe
+0:0:264100783   RockZito .pe
+0:0:730685524   NoObkill .pe
+0:0:1659323319  strxyoyo .pe
+0:0:1843358354  JuanKo .pe
+0:0:1776430337  Auzder .pe
+0:0:645119768   Auzder .pe
+0:0:1278075505  matatelas .pe
+0:0:293004078   hold .pe
+0:0:640529802   HgRuNt .pe
+0:0:27799625    Zergcito .pe
+0:0:728842844   XoXo .pe
+0:0:1545322664  impulsivo .pe
+0:0:2116322085  JuanKo .pe
+0:0:1565400131  Klonoa .pe
+0:0:1629263808  pshico .pe
+0:0:944520610   LeoO .pe
+0:0:362475971   Arenita .pe
+0:0:1912898752  NoobKil .pe
+0:0:1035695266  Kaio-Ken .pe
+0:0:1035042299  Kaio-Ken .pe
+0:0:205990547   Kchorro .pe
+0:0:567772433   Joseliito .pe
+0:0:971314915   Ze! .pe
+0:0:546710599   Ailsa .pe
+0:0:1261373265  Malfoii .pe
+0:0:1154560055  DanieLZiTo .pe
+0:0:1902714049  DanieLZiTo .pe
+0:0:488750384   Zero-Hunter .pe
+0:0:1696630857  Nicol .pe
+0:0:1671269505  DontCareOskY .pe
+0:0:381829109   Clever .pe
+0:1:634392058   K-Fake .pe
 
 //Brazil .br
 0:0:80279612    ShooTCrazY .br
@@ -1845,7 +2601,7 @@
 0:0:19099605    MbM .br
 0:1:1612362     Tchan .br
 0:0:3635034     AiM .br
-0:0:25632317    Mattymanny br
+0:0:25632317    Mattymanny .br
 0:0:848605      Chaves .br
 0:1:6795689     Chaves .br
 0:1:3685011     sKaZ .br
@@ -1870,6 +2626,13 @@
 0:1:34220528    parklez .br
 0:1:151057162   herly .br
 0:1:196168117 	opXamas .br
+0:1:34291930    Alucard .br
+0:1:42965680    raisson .br
+0:1:3805266     gian .br
+0:0:82645966    mave .br
+0:0:695100      Raisson .br
+0:0:912673978   Raisson .br
+0:1370808       Pnkd .br
 
 //United States (USA) .us
 0:0:41089503    Blaine_ .us
@@ -2404,6 +3167,8 @@
 0:1:419469501   tmob .us
 0:0:87738353    FpsGerald .us
 0:0:229768883   wozniak .us
+0:1:800876175   Mastercow .us
+0:1:5917417     Mastercow .us
 
 //Canada .ca
 0:0:31801       Silv3r .ca
@@ -2503,6 +3268,8 @@
 0:0:5807418     HSForya12 .ca
 0:0:84455187    KeaganExtremeGaming .ca
 0:1:32911461    nick .ca
+0:0:434226206   kakarot .ca
+0:1:423347490   Kakarott .ca
 
 //Mexico .mx
 0:0:41915077    Juck@` .mx
@@ -2531,6 +3298,11 @@
 0:1:23067533    Os1R1s .mx
 0:1:88087593    House .mx
 0:0:1482893     tomato .mx
+0:0:126225520   alfreed .mx
+0:1:117527748   r15 .mx
+0:0:507520938   Happy .mx
+0:0:49678815    Bumo .mx
+0:1:657487498   fatox .mx
 
 //Spain .es
 0:0:72956       crT .es
@@ -2730,6 +3502,8 @@
 0:1:33132360    Nicko .uy
 0:1:60671071    Nicko .uy
 0:0:34077213    Emi .uy
+0:0:81019569    Pezezito .uy
+0:1:780552481   Starwind .uy
 
 //Portugal .pt
 0:0:5934078     pakito .pt
@@ -2907,6 +3681,7 @@
 0:1:507478562   KazBoy .kz
 0:0:207952719   ich .kz
 0:0:488253810   ScriptedSnark .kz
+0:0:101605859   me3xt .kz
 
 //Moldova .md
 0:1:25403545    Lia_033 .md
@@ -2918,6 +3693,7 @@
 0:0:64442191    Capablanca .mk
 0:0:3188242     psihopat .mk
 0:1:169975596   chuckskull .mk
+0:0:99184457    Capablanca .mk
 
 //Slovakia .sk
 0:1:13021582    I)ARTHI)ETH .sk
@@ -2938,9 +3714,13 @@
 //Chile .cl
 0:0:35172962    waali .cl
 0:0:32332472    MarK(mK) .cl
+0:0:1765072513  Shileno .cl
+0:0:75827845    Shileno .cl
+0:0:744016203   KaBum .cl
 
 //Paraguay .py
 0:0:42434320    Carlitos .py
+0:1:440215333   Sap .py
 
 //China .cn
 0:1:16725885    Dax .cn
@@ -3029,6 +3809,20 @@
 0:0:12499557    Saint Soldier .ve
 0:0:58181672    Arianon .ve
 0:1:56402448    Sky .ve
+0:0:231986364   Itachi .ve
+0:0:1385329075  Edwardestroyer .ve
+0:0:695448832   Jes s .ve
+0:0:1563013611  Shark .ve
+0:0:2015225025  Chopo .ve
+0:1:703374863   Monstercat .ve
+0:1:854279977   Valen-Tomoki .ve
+0:0:619069200   Rodrigo .ve
+0:0:773772426   Rodrigo .ve
+0:0:333658461   Canuto_Games .ve
+0:1:555024433   Gerardo .ve
+0:0:426353226   Tony .ve
+0:0:528057723   Xander-NoRS .ve
+0:1:774227044   Dimitry .ve
 
 //Singapore .sg
 0:1:39881016    sfiq12 .sg
@@ -3089,18 +3883,28 @@
 
 //Croatia .hr
 0:1:704212      Blad .hr
+0:0:3669503     deep .hr
 
 //Morocco .ma
 0:0:91182668    Kuma .ma
 
 //Guatemala .gt
 0:1:186237054   NicolaSs .gt
+0:1:741441278   Empty .gt
+0:1:805918735   Hideki .gt
 
 // Palestine .ps
 0:0:6789757     R@$heed990 .ps
 
 // Vietnam .vn
 0:1:112775402   2838 .vn
+
+//Honduras .hn
+0:0:6159634     slappy .hn
+0:1:434412536   slappy .hn
+
+//Colombia .co
+0:0:40179734    SalchichoN .co
 
 //Unknown-Seen in S'lag
 0:0:1235898     |||Sk4||| .??
@@ -3123,6 +3927,7 @@
 0:1:114997      ScaMPi .??
 0:1:1929676     Ronald .??
 0:1:3947506     n00b. .??
+0:0:448901285   SnickeR .??
 
 //Unknown-Never seen in S'lag
 0:1:24708992    gans .??
@@ -3221,3 +4026,4 @@
 0:1:420083      ArOa .??
 0:1:3849        Ethan .??
 0:0:16556009    summer .??
+0:4:1193913753  mongol .??

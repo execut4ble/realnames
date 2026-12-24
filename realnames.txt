@@ -1823,7 +1823,7 @@
 0:0:243271802   wailer .ar
 0:0:557990675   Bagu .ar
 0:0:963739129   cheto .ar
-1:0:1961661642  chitero
+1:0:1961661642  chitero .ar
 0:0:11791588    diego .ar
 0:1:205015711   Ladro .ar
 0:0:92330921    nachoz .ar
@@ -1912,7 +1912,7 @@
 0:1:46026       Luxray .ar
 0:0:179686364   Luxray .ar
 0:0:187295653   Laura .ar
-0:0:33940431    Ar!eeL
+0:0:33940431    Ar!eeL .ar
 0:1:241201268   Enemy .ar
 0:1:746487476   L .ar
 0:1:515699596   Elmo .ar
@@ -2025,7 +2025,7 @@
 0:0:572710750   FRANK .pe
 0:0:31465       MarcOz .pe
 0:1:625895773   cesariin .pe
-0:0:955862984   CHOLO FINO .PE
+0:0:955862984   CHOLO FINO .pe
 0:0:1146049338  Alma Solitaria .pe
 0:0:86552       Assassin .pe
 0:1:107218298   Daniel .pe
@@ -2070,7 +2070,7 @@
 0:1:571404263   Raul .pe
 0:0:632034926   Mordekai .pe
 0:0:614047606   D4sk .pe
-0:0:468817797   FERNANDO SICARIO .PE
+0:0:468817797   FERNANDO SICARIO .pe
 0:0:565821347   yerbita .pe
 0:0:1970091845  Ninio .pe
 0:0:1792226956  Ghost.pe / Mesias .pe
@@ -2086,7 +2086,7 @@
 0:1:695882408   Bendercito .pe
 0:0:1930141876  RAAA .pe
 0:0:463918774   Dk de Huancayo .pe
-0:0:199736227   Arcano. pe
+0:0:199736227   Arcano .pe
 0:0:2124792397  Ludmila .pe
 0:0:918052518   Mordekai .pe
 0:0:58767014    intel .pe
@@ -2154,8 +2154,8 @@
 0:0:530798587   Exodia .pe
 0:0:1137556389  :) .pe
 0:0:754398022   Yellowcard .pe
-0:1:418711435   ew.nose
-0:1:451630148   James.nose
+0:1:418711435   ew.nose .pe
+0:1:451630148   James.nose .pe
 0:1:48568561    JhEymicitO .pe
 0:0:745769573   La gorda sexy .pe
 0:0:2072758795  [ V-_-V ]* IP_6666 .pe
@@ -2171,8 +2171,8 @@
 0:1:510464553   Vendetta .pe
 0:0:1063148421  Yarita Lizeth .pe
 0:0:1851351495  skik .pe
-0:0:407266503   Napalm.pe/Yoshiski
-0:0:633806232   Yoshiski.pe / gdM.Sofia
+0:0:407266503   Napalm.pe/Yoshiski .pe
+0:0:633806232   Yoshiski.pe / gdM.Sofia .pe
 0:0:362076860   Riddim .pe
 0:1:458203089   Ajax .pe
 0:1:74940414    templao .pe
@@ -2211,13 +2211,13 @@
 0:0:1598253637  000 .pe
 0:0:305011361   Adrian :) .pe
 0:1:94749539    1007if1c .pe
-0:0:1289827811  ME CACHO A.pe / matreros.j
+0:0:1289827811  ME CACHO A.pe / matreros.j .pe
 0:0:1861395453  lMax .pe
 0:0:418526605   Player .pe
 0:0:1850798535  ABEL AGUERO .pe
 0:0:1304840953  Godsmack .pe
 0:0:426622672   FranGali$ter .pe
-0:0:1879874118  Maria JERUSALEN.pe [CHETO]
+0:0:1879874118  Maria JERUSALEN.pe [CHETO] .pe
 0:0:226631018   Assassins_1.6 .pe
 0:0:434775827   Etzer .pe
 0:0:55893446    Racumin .pe
@@ -2228,7 +2228,7 @@
 0:0:917787471   alex .pe
 0:0:1122758762  shroud .pe
 0:0:145047568   590 .pe
-0:0:1060245358  tony.pe cheto
+0:0:1060245358  tony.pe cheto .pe
 0:0:1016016201  kensan hijo .pe
 0:0:1499168845  NaNi .pe
 0:0:123788298   ice .pe
@@ -2479,7 +2479,7 @@
 0:0:8671511818  PitlBull .pe
 0:0:867151181   PitlBull .pe
 0:0:1732397681  Tatufex .pe
-0:0:590021313   falso urban
+0:0:590021313   falso urban .pe
 0:0:210458082   Darkzito .pe
 0:0:205615212   Darkzito .pe
 0:0:678072561   Darkzito .pe
@@ -2490,7 +2490,6 @@
 0:0:230300760   diabolico .pe
 0:0:681808592   Whorkein .pe
 0:0:636436141   Rockman .pe
-0:0:654536785   NetCom-ID
 0:0:828864325   K3NS4N .pe
 0:0:160459848   Andre .pe
 0:0:1202200000  Urban .pe
@@ -2550,27 +2549,6 @@
 0:0:1545322664  impulsivo .pe
 0:0:2116322085  JuanKo .pe
 0:0:1565400131  Klonoa .pe
-0:0:1154550903  NetCom-ID
-0:0:1670641849  NetCom-ID
-0:0:1154578410  NetCom-ID
-0:0:1559545138  NetCom-ID
-0:0:1670272116  NetCom-ID
-0:0:1670259965  NetCom-ID
-0:0:1670264454  NetCom-ID
-0:0:1154578124  NetCom-ID
-0:0:2085452445  NetCom-ID
-0:0:267837357   NetCom-ID
-0:0:1319895899  CiberNET-ID
-0:0:1399271540  CiberNET-ID
-0:0:1320118176  CiberNET-ID
-0:0:1638690704  CiberNET-ID
-0:0:1320642924  CiberNET-ID
-0:0:1311536796  CiberNET-ID
-0:0:745470349   CiberNET-ID
-0:0:743311067   CiberNET-ID
-0:0:742882235   CiberNET-ID
-0:0:1320121446  CiberNET-ID
-0:0:745470276   CiberNET-ID
 0:0:1629263808  pshico .pe
 0:0:944520610   LeoO .pe
 0:0:362475971   Arenita .pe
@@ -2588,6 +2566,7 @@
 0:0:1696630857  Nicol .pe
 0:0:1671269505  DontCareOskY .pe
 0:0:381829109   Clever .pe
+0:1:634392058   K-Fake .pe
 
 //Brazil .br
 0:0:80279612    ShooTCrazY .br
@@ -3524,7 +3503,7 @@
 0:1:60671071    Nicko .uy
 0:0:34077213    Emi .uy
 0:0:81019569    Pezezito .uy
-0:1:780552481   Starwind
+0:1:780552481   Starwind .uy
 
 //Portugal .pt
 0:0:5934078     pakito .pt
@@ -3949,7 +3928,6 @@
 0:1:1929676     Ronald .??
 0:1:3947506     n00b. .??
 0:0:448901285   SnickeR .??
-0:1:634392058   K-Fake .pe
 
 //Unknown-Never seen in S'lag
 0:1:24708992    gans .??
@@ -4048,4 +4026,4 @@
 0:1:420083      ArOa .??
 0:1:3849        Ethan .??
 0:0:16556009    summer .??
-0:4:1193913753  mongol
+0:4:1193913753  mongol .??

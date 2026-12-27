@@ -224,7 +224,7 @@
 0:0:49394359    v0id .ru
 0:0:80509248    raintnt .ru
 0:0:70848222    shar .ru
-0:1:62149726    _Smiley .ru
+0:1:62149726    Smiley .ru
 0:1:172041304   MalinovayaAgonia .ru
 0:0:73739339    bkmz .ru
 0:0:464836690   Sobaka_Ruzhaya .ru
@@ -256,7 +256,7 @@
 0:0:85854020    Freelancer .ru
 0:0:441582327   YouSon .ru
 0:1:37523633    JeaN .ru
-0:0:90266823    greatbeast666 .ru
+0:0:90266823    greatbeast .ru
 0:0:62678787    derf4 .ru
 0:0:506812425   Gorlix .ru
 0:0:245741470   HitHeiv .ru
@@ -264,18 +264,18 @@
 0:1:11151702    JAG .ru
 0:1:207403352   MrVilka15 .ru
 0:0:220206269   de_fer .ru
-0:0:22383509    Cavej .ru
+0:0:22383509    Cave .ru
 0:1:418655277   nexx .ru
 0:0:481150761   GamePad .ru
 0:1:10361831    Cache .ru
 0:1:452361416   inoshepotyanin228 .ru
 0:0:425766746   Di3aner .ru
-0:0:1007836     Drew .ru
+0:0:1007836     Drewjkeee .ru
 0:0:58918243    Krossis1337 .ru
 0:0:11129814    KenyII .ru
 0:1:52367504    Tecna .ru
 0:0:195720235   PegasDoggeAM .ru
-0:1:435791143   InfiniteC0re .ru
+0:1:435791143   InfiniteCore .ru
 0:1:44383156    Bloodvez .ru
 0:1:26097265    topoviygus .ru
 0:0:110083      juice .ru
@@ -284,7 +284,16 @@
 0:0:148463886   Joker .ru
 0:1:14398709    five5laps .ru
 0:0:158915566   bkmz .ru
-0:1:220101155   Rob .ru
+0:1:220101155   Robert Sh. .ru
+0:1:773754137   -xti9 .ru
+0:1:485253842   ItzDoVi .ru
+0:0:791435442   Mr.Vll??d3 .ru
+0:0:811883351   mrkot .ru
+0:1:544431926   NeX1nG .ru
+0:0:198131608   nuem .ru
+0:1:779502874   pavlov634 .ru
+0:0:923445430   ssssdarkyu) .ru
+0:0:646111869   vovch1k666 .ru
 
 //Belarus .by
 0:0:18416505    Unisol .by
@@ -330,6 +339,8 @@
 0:0:3469990     Babeuwls .by
 0:1:123899331   RedLine .by
 0:0:49626019    DanieloZ .by
+0:0:221299364   MB4ND .by
+0:1:453040573   VanyaPucoB .by
 
 //Ukraine .ua
 0:0:17775485    Mad3x .ua
@@ -406,7 +417,7 @@
 0:1:102191      Gr!eF .ua
 0:1:189284513   ruenn .ua
 0:0:228130486   ya_ilya .ua
-0:0:210426992   Alw4n .ua
+0:0:210426992   alwan .ua
 0:1:17694923    Berzerker .ua
 0:0:456013637   Maksimka .ua
 0:0:597818474   pr0lert .ua
@@ -422,6 +433,10 @@
 0:1:543125180   Grief .ua
 0:0:583926200   Grief .ua
 0:0:580191793   Grief .ua
+0:0:193700411   BreadWhite .ua
+0:1:465059042   Defaultikkk .ua
+0:0:1316684     mm5 .ua
+0:1:832936120   skyro .ua
 
 //Latvia .lv
 0:0:229254288   GauSS?? .lv
@@ -447,6 +462,7 @@
 0:1:74873105    Vechs .lv
 0:1:78208512    Zhuk0w .lv
 0:1:44568643    ALLAN .lv
+0:0:24271095    Lymetel .lv
 
 //France .fr
 0:1:48272434    FeDoR .fr
@@ -585,6 +601,7 @@
 0:0:13519260    AmZi .fr
 0:0:98913307    mxpph .fr
 0:0:11385810    8ball .fr
+0:0:444312752   Callypig .fr
 
 //Germany .de
 0:1:850495      DaRq .de
@@ -841,6 +858,8 @@
 0:0:11706392    pacMan .de
 0:1:639538868   Lepha .de
 0:0:1927453     Lepha .de
+0:0:162079996   Joah230 .de
+0:0:5054738     qckdth .de
 
 //Turkey .tr
 0:1:187581111   bluj .tr
@@ -993,7 +1012,7 @@
 0:0:97844923    Realist .tr
 0:0:122760176   heart .tr
 0:1:2077319     scorpion .tr
-0:0:113338727   TooL .tr
+0:0:113338727   TooL / Wilson .tr
 0:0:54434483    OnlyOne .tr
 0:0:136074960   YARDAK .tr
 0:1:121013361   SNOW .tr
@@ -1060,7 +1079,7 @@
 0:1:189758664   bordobere .tr
 0:0:113033127   JU3A* .tr
 0:1:151685383   Kenzz0r .tr
-0:1:3125485     -AnnenWorkin- .tr
+0:1:3125485     -AnnenWorkin- / gordon .tr
 0:0:422164327   -AnnenWorkin- .tr
 0:0:436885269   -AnnenWorkin- .tr
 0:0:437006409   -AnnenWorkin- .tr
@@ -1130,6 +1149,8 @@
 0:0:1927040     dogubey .tr
 0:0:147710984   Forty-Seven .tr
 0:1:577616150   Forty-Seven .tr
+0:1:439843559   Ghostv .tr
+0:0:584205534   Noyan .tr
 
 //Finland .fi
 0:0:7945437     Reaper .fi
@@ -1192,6 +1213,9 @@
 0:0:31337671    sadf .fi
 0:0:48796829    Us3l3ss .fi
 0:0:48651379    Lyren .fi
+0:1:149378579   LOKKI .fi
+0:1:74984903    Razzie .fi
+0:0:12767680    tuhmapoika .fi
 
 //Bulgaria .bg
 0:0:86742       2pac .bg
@@ -1265,6 +1289,7 @@
 0:1:184038160   Kisimov .bg
 0:0:35879020    trix .bg
 0:1:798349098   Chucky .bg
+0:0:709885023   es1m .bg
 
 //Netherlands .nl
 0:1:48870741    XiSz .nl
@@ -1350,6 +1375,7 @@
 0:1:458522      TAO .nl
 0:1:26259751    HiipFire .nl
 0:1:41770765    Marckvdv .nl
+0:0:244531187   Gman .nl
 
 //Sweden .se
 0:1:22103689    Nax .se
@@ -1427,6 +1453,8 @@
 0:0:8726966     brainfluid .se
 0:1:28299457    nyddesson .se
 0:1:123683345   Ishmael .se
+0:0:57457881    TmeXeZ .se
+0:0:608669398   Svadmp .se
 
 //Norway .no
 0:1:2349815     Viking .no
@@ -1689,6 +1717,8 @@
 0:1:420777771   sabian .uk
 0:1:109694876   sabian .uk
 0:0:17835546    mystic .uk
+0:0:196139412   bingodeagle .uk
+0:1:179516011   cocokat .uk
 
 //Argentina .ar
 0:0:42341       Airm4x .ar
@@ -1945,6 +1975,15 @@
 0:0:921458270   Chapu .ar
 0:1:17646011    Pelo .ar
 0:0:570875308   Beek .ar
+0:1:20980427    Awareness .ar
+0:0:30155537    Clue .ar
+0:1:686944084   code .ar
+0:0:213864533   JoaquinG08 .ar
+0:1:439583378   Nywes .ar
+0:1:89879468    pi .ar
+0:0:138516905   sh1boi .ar
+0:1:955638698   Tango-33 .ar
+0:1:914937076   Tinchiio .ar
 
 //Peru .pe
 0:1:80126850    ~oAs!s .pe
@@ -2633,9 +2672,12 @@
 0:0:695100      Raisson .br
 0:0:912673978   Raisson .br
 0:1370808       Pnkd .br
+0:0:446716272   Beninhoo .br
+0:0:499125583   Cristhian Grundmann .br
+0:1:46864841    Koromu .br
 
 //United States (USA) .us
-0:0:41089503    Blaine_ .us
+0:0:41089503    blaine .us
 0:1:4977852     blank .us
 0:0:38159698    Mr.ScRaPpY .us
 0:1:30353432    -Maverick- .us
@@ -3151,7 +3193,7 @@
 0:0:4427041     SPIXIA .us
 0:1:35965733    PieIsGood .us
 0:0:3200802     Link .us
-0:1:58686581    elsie .us
+0:1:58686581    elsie / speedfriend .us
 0:1:129194183   numbers .us
 0:1:34907633    adamantite .us
 0:0:86484278    parousia1729 .us
@@ -3169,6 +3211,10 @@
 0:0:229768883   wozniak .us
 0:1:800876175   Mastercow .us
 0:1:5917417     Mastercow .us
+0:0:47005136    aciidz .us
+0:0:66435016    ArticPeach .us
+0:1:202339692   cmos .us
+0:1:38038405    sawwl .us
 
 //Canada .ca
 0:0:31801       Silv3r .ca
@@ -3270,6 +3316,7 @@
 0:1:32911461    nick .ca
 0:0:434226206   kakarot .ca
 0:1:423347490   Kakarott .ca
+0:1:397845955   wecira .ca
 
 //Mexico .mx
 0:0:41915077    Juck@` .mx
@@ -3364,6 +3411,7 @@
 0:1:228566      AlGuNo .es
 0:1:109794290   IkerPineapple .es
 0:1:45444593    Geldegor .es
+0:0:778009756   caixa .es
 
 //Belgium .be
 0:0:36705       prydZ .be
@@ -3462,6 +3510,7 @@
 0:1:26912185    fykseN .cz
 0:1:15644863    ChiChiN .cz
 0:0:41898560    the_kovic .cz
+0:1:119837155   mitsu .cz
 
 //Austria .at
 0:1:123408      scieN7isT .at
@@ -3547,6 +3596,8 @@
 0:1:108994433   dj_boshen .pl
 0:1:574499703   [ST]Dawid POLSKA .pl
 0:1:64540590    lucksasul .pl
+0:1:22164805    poczi .pl
+0:0:600154755   stumbleondoor .pl
 
 //Romania .ro
 0:1:21138677    vOmi .ro
@@ -3586,6 +3637,7 @@
 0:1:74772708    EddWardG .ro
 0:1:157656927   Razvy .ro
 0:1:220794854   swoopae .ro
+0:0:6804707     negociatorionut .ro
 
 //Hungary .hu
 0:1:12881171    mind1 .hu
@@ -3626,6 +3678,7 @@
 0:0:663141      LeLe .it
 0:1:1150789     JoFranz .it
 0:1:3403685     RuBiN .it
+0:1:8971418     Cianez .it
 
 //Algeria .dz
 0:1:22437207    Mounir .dz
@@ -3640,7 +3693,9 @@
 0:1:17784529    EL MEFRINI .dz
 0:1:86182930    algeria .dz
 0:1:55539925    AGantIVIrus .dz
-0:0:205656127   Kakarotossj .dz
+0:0:205656127   Kakaroto.ssj .dz
+0:1:123563537   AhmedMalad .dz
+0:1:212840043   KaderChinwi (Tco) .dz
 
 //Lithuania .lt
 0:1:18702116    fkk .lt
@@ -3652,12 +3707,16 @@
 0:0:23559209    Obama|SMD .lt
 0:1:28422378    execut4ble .lt
 0:1:38787082   	gAiDyS .lt
-0:1:53373762 	  Scoutas .lt
+0:1:53373762 	Scoutas .lt
 0:1:26728162    Pjuvis .lt
 0:1:437432354   polar .lt
 0:0:38790502    niobis .lt
 0:1:107027695   WhyWhy43 .lt
 0:1:451506944   DainiuxasNX .lt
+0:1:780846304   DainiuxasNX .lt
+0:1:930797483   damurka .lt
+0:0:3716120     Mythical .lt
+0:1:57173393    Sukabletaskis .lt
 
 //Denmark .dk
 0:1:34726189    Spoinkinator .dk
@@ -3669,6 +3728,8 @@
 0:0:5942530     pick?? .dk
 0:1:268430      sgt.moller .dk
 0:0:18952757    StefNNNN .dk
+0:0:927326794   ChuckyPancamo .dk
+0:1:47541741    maltemller .dk
 
 //Kazakhstan .kz
 0:1:38722138    new_york .kz
@@ -3681,13 +3742,14 @@
 0:1:507478562   KazBoy .kz
 0:0:207952719   ich .kz
 0:0:488253810   ScriptedSnark .kz
-0:0:101605859   me3xt .kz
+0:0:101605859   MeExt .kz
 
 //Moldova .md
 0:1:25403545    Lia_033 .md
 0:0:30824248    Lia_033 .md
 0:0:27211487    Burrito .md
 0:0:161198241   bencik .md
+0:1:495169843   qyuetx .md
 
 //Macedonia .mk
 0:0:64442191    Capablanca .mk
@@ -3710,6 +3772,8 @@
 0:1:3172950     Miuko .sk
 0:1:225396394   Xirus .sk
 0:1:15313922    WilliamTheSloth .sk
+0:0:135177732   adasdsad .sk
+0:0:8034        jrik .sk
 
 //Chile .cl
 0:0:35172962    waali .cl
@@ -3717,6 +3781,8 @@
 0:0:1765072513  Shileno .cl
 0:0:75827845    Shileno .cl
 0:0:744016203   KaBum .cl
+0:0:83007023    pauze .cl
+0:1:737549667   Skiipancito .cl
 
 //Paraguay .py
 0:0:42434320    Carlitos .py
@@ -3727,6 +3793,7 @@
 0:0:32497982    KuoMInTang .cn
 0:0:436033674   RRTS Chun .cn
 0:0:116268391   MXYLR .cn
+0:0:533403434   daxiao .cn
 
 //Jordan .jo
 0:0:25774349    $h@N4K .jo
@@ -3742,7 +3809,7 @@
 0:1:3651388     J.Rooney .ie
 0:1:568460      ULSTER .ie
 0:1:2944559     J.Rooney .ie
-0:1:191416347   Haiku .ie
+0:1:191416347   h@iku .ie
 
 //Montenegro .me
 0:1:15093866    Mhono .me
@@ -3787,6 +3854,8 @@
 0:1:64532746    spikehunter .au
 0:0:121190996   InputEvelution .au
 0:0:75156971    Munted .au
+0:0:73424678    cymx .au
+0:1:16716622    Shigbeard .au
 
 //Switzerland .ch
 0:0:222072      Golem .ch
@@ -3804,6 +3873,7 @@
 //Israel .il
 0:0:31357759    Happy .il
 0:0:101864      Moggadactyl .il
+0:1:189282780   KipOd .il
 
 //Venezuela .ve
 0:0:12499557    Saint Soldier .ve
@@ -3829,6 +3899,7 @@
 
 //Bosnia and Herzegovina .ba
 0:0:21392217    Fufe .ba
+0:0:551479055   HaMi .ba
 
 //Serbia
 0:1:437198      freak .rs
@@ -3840,7 +3911,6 @@
 0:1:1532424     aro .si
 0:1:54103       Krawca .si
 0:1:67794326    Filip_shukky .si
-0:1:57173393    Son1x .si
 
 //Japan .jp
 0:0:4500727     bAd .jp
@@ -3852,6 +3922,8 @@
 //Greece .gr
 0:1:586596      Mr.reg .gr
 0:0:1943487     InFatuAteD .gr
+0:1:445275405   Doctoraki .gr
+0:1:621807469   guru .gr
 
 //Luxembourg .lu
 0:0:8470147     lux .lu
@@ -3895,6 +3967,7 @@
 
 // Palestine .ps
 0:0:6789757     R@$heed990 .ps
+0:0:60927516    KareeM^ .ps
 
 // Vietnam .vn
 0:1:112775402   2838 .vn
@@ -3905,6 +3978,13 @@
 
 //Colombia .co
 0:0:40179734    SalchichoN .co
+
+//Egypt .eg
+0:0:714487206   ATTANG .eg
+0:1:729701928   KILLER GUN 2.2 .eg
+
+//Albania .al
+0:1:585388940   aws0em .al
 
 //Unknown-Seen in S'lag
 0:0:1235898     |||Sk4||| .??
